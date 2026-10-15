@@ -1,48 +1,65 @@
 <template>
   <section id="how-it-works" class="bg-cream px-4 py-16 md:px-8 md:py-20">
     <div class="mx-auto w-full max-w-7xl">
-      <p class="eyebrow">How It Works</p>
-      <h2 class="section-title mt-2">A digital organizer, not just a CRM.</h2>
+      <h2 class="section-title text-plum">A digital organizer, not just a CRM.</h2>
+      <p class="mt-4 text-sm text-black md:text-base">
+        Circle is designed around the real workflows of advocacy organizations:
+      </p>
 
-      <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Relational organizing</h3>
-          <p class="card-copy">Track communities, leaders, and relationships over time, not just contacts.</p>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Issue-based work</h3>
-          <p class="card-copy">Organize data around campaigns and issues, not just lists or donors.</p>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Coalition coordination</h3>
-          <p class="card-copy">Support coordination across organizations, tables, campaigns, and networks.</p>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Adaptive strategy</h3>
-          <p class="card-copy">Work with messy, evolving data instead of forcing false structure.</p>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Integrated workflows</h3>
-          <p class="card-copy">Bring outreach, tracking, reporting, and strategy into one place.</p>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">Resource organizing</h3>
-          <p class="card-copy">
-            Track funders, opportunities, and relationships as part of your broader strategy — not separate from the work,
-            but integrated into how power and resources move.
-          </p>
-        </article>
+      <div class="mt-8 grid items-start gap-4 md:grid-cols-2 lg:grid-cols-5">
+        <div v-for="(column, index) in columns" :key="index" class="grid gap-4">
+          <article v-for="card in column" :key="card.title" class="js-reveal rounded-xl bg-plum p-4 text-cream">
+            <div class="border-t-4 border-cream pt-3">
+              <h3 class="font-main text-sm font-bold">{{ card.title }}</h3>
+              <p class="mt-3 text-xs leading-relaxed">{{ card.copy }}</p>
+            </div>
+          </article>
+        </div>
       </div>
 
-      <p class="section-copy mt-8 max-w-5xl">
-        Circle is designed around the real workflows of advocacy organizations: If your work depends on relationships,
-        trust, coordination, and moving resources across people and organizations, this is for you.
+      <p class="mt-8 text-sm font-bold text-black md:text-base">
+        If your work depends on relationships, trust, coordination, and moving resources across people and
+        organizations, this is for you.
       </p>
     </div>
   </section>
 </template>
+
+<script setup>
+const columns = [
+  [
+    {
+      title: 'Relational memory',
+      copy: 'Remember who people are, how they’re connected, what they care about, and how those relationships have changed over time.'
+    }
+  ],
+  [
+    {
+      title: 'Campaign memory',
+      copy: 'Keep the history of campaigns, issues, decisions, and lessons accessible beyond the people who happened to be in the room.'
+    }
+  ],
+  [
+    {
+      title: 'Coalition memory',
+      copy: 'Hold onto who knows whom, where trust lives, what partners have committed to, and what you’ve learned from working together.'
+    }
+  ],
+  [
+    {
+      title: 'Strategic memory',
+      copy: 'Capture what you tried, what changed, what worked, and why—so strategy can evolve without starting over.'
+    },
+    {
+      title: 'Organizational memory',
+      copy: 'Keep outreach, decisions, context, and learning connected so knowledge doesn’t disappear when staff or roles change.'
+    }
+  ],
+  [
+    {
+      title: 'Resource memory',
+      copy: 'Remember where resources came from, how relationships developed, what was promised, and where opportunities might emerge next.'
+    }
+  ]
+]
+</script>

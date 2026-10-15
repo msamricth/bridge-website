@@ -2,33 +2,23 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-primary-50: hsl(317 30% 96%);
-  --color-primary-100: hsl(317 30% 90%);
-  --color-primary-200: hsl(317 29% 80%);
-  --color-primary-300: hsl(317 30% 60%);
-  --color-primary-400: hsl(317 31% 40%);
-  --color-primary-500: hsl(317 31% 25%);
-  --color-primary-600: hsl(317 32% 20%);
-  --color-primary-700: hsl(317 33% 15%);
-  --color-primary-800: hsl(317 34% 10%);
-  --color-primary-900: hsl(317 35% 6%);
-
-  --color-accent: hsl(12 76% 61%);
-  --color-accent-700: hsl(12 74% 48%);
-
-  --color-highlight: hsl(45 87% 62%);
-
-  --color-secondary-50: hsl(27 60% 97%);
-  --color-secondary-100: hsl(27 61% 93%);
-  --color-secondary-200: hsl(27 61% 89%);
-
-  --color-slate-700: hsl(0 0% 18%);
-  --color-slate-900: hsl(0 0% 8%);
-
-  --color-cream: hsl(36 65% 95%);
+  --color-plum: #522B47;
+  --color-cream: #F4E1D2;
+  --color-yellow: #F2C94C;
+  --color-coral: #E76F51;
+  --color-black: #000000;
+  --color-white: #FFFFFF;
 
   --font-heading: 'Baloo Thambi 2', cursive;
   --font-main: 'DM Sans', sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 4rem;
 }
 
 @layer base {
@@ -39,7 +29,7 @@
   body {
     margin: 0;
     font-family: var(--font-main);
-    color: var(--color-slate-900);
+    color: var(--color-black);
     background-color: var(--color-cream);
   }
 
@@ -59,7 +49,7 @@
   }
 
   .eyebrow {
-    @apply text-xs font-bold uppercase tracking-[0.2em] text-primary-500;
+    @apply text-xs font-bold uppercase tracking-[0.2em] text-plum;
   }
 
   .section-title {
@@ -67,11 +57,11 @@
   }
 
   .section-copy {
-    @apply text-lg leading-relaxed text-slate-700;
+    @apply text-lg leading-relaxed text-black;
   }
 
   .card-base {
-    @apply rounded-3xl border border-primary-900/10 p-6 shadow-sm;
+    @apply rounded-3xl border border-plum/10 p-6 shadow-sm;
   }
 
   .card-title {
@@ -92,10 +82,10 @@
 
   .card-list li::before {
     content: '';
-    @apply absolute left-0 top-2 h-2 w-2 rounded-full bg-accent;
+    @apply absolute left-0 top-2 h-2 w-2 rounded-full bg-coral;
   }
 
   .audience-pill {
-    @apply rounded-full border-2 border-slate-900/30 bg-secondary-50 px-4 py-2 text-sm font-bold uppercase tracking-wide;
+    @apply rounded-full border-2 border-black/30 bg-white px-4 py-2 text-sm font-bold uppercase tracking-wide;
   }
 }

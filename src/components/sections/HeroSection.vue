@@ -1,36 +1,36 @@
 <template>
-  <section id="top" class="bg-primary-700 text-secondary-100">
-    <div class="mx-auto grid w-full max-w-7xl gap-10 px-4 py-14 md:grid-cols-12 md:items-center md:px-8 md:py-20">
-      <div class="md:col-span-6">
-        <p class="js-hero-kicker mb-4 inline-flex rounded-full bg-accent/20 px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-highlight">
-          Circle CRM
-        </p>
-        <h1 class="js-hero-headline font-heading text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl">
-          Organizing infrastructure built for movements, not markets.
-        </h1>
-        <p class="js-hero-copy mt-6 max-w-2xl text-lg text-secondary-100/90">
-          Purpose-built organizing tech for grassroots organizations, coalitions &amp; networks that are done with managing
-          their work in spreadsheets, and want a tool that supports how they actually work.
-        </p>
+  <section id="top" class="bg-plum text-cream w-full overflow-clip">
+    <div class="mx-auto max-w-7xl px-4 md:px-8 pb-8">
+      <h1 class="js-hero-headline font-heading text-4xl font-bold text-cream pt-6 relative z-10">
+        Organizing infrastructure<br />
+        built for <span class="text-coral">movements</span>, not markets.
+      </h1>
 
-        <div class="js-hero-ctas mt-8 flex flex-wrap gap-2 md:gap-3">
-          <PrimaryButton href="#early-access" label="Request Early Access" tone="primary" aria-label="Request Early Access" />
-          <PrimaryButton href="#how-it-works" label="How It Works" tone="secondary" aria-label="How It Works" />
+      <div class="mt-6 relative w-full">
+        <div class="relative min-h-[320px] md:min-h-[400px] lg:w-3/5 xl:w-1/2 z-10">
+          <svg-hero-shape class="svg-hero-shape pointer-events-none absolute lg:left-0 -top-5 z-0 w-[160%] md:w-[120%] -inset-x-30 md:-inset-x-20 lg:w-full" />
+
+          <div class="js-hero-intro relative z-10 flex flex-col justify-between h-full text-center lg:text-left">
+            <p class="js-hero-copy max-w-[500px] text-xl mx-auto text-plum/90 px-6 pt-6 lg:pt-10 md:mb-8 lg:mb-12">
+              Circle is organizing infrastructure for grassroots organizations, coalitions, and networks that have outgrown spreadsheets and disconnected tools. Built around relationships, coordination, and the way organizing actually works.
+            </p>
+<div>
+            <div class="js-hero-ctas mt-8 flex items-center gap-3 md:gap-4 flex-wrap justify-center">
+              <PrimaryButton href="#early-access" label="Request Early Access" tone="primary" aria-label="Request Early Access" size="medium" />
+              <PrimaryButton :colors="{background:'fill-cream', text: 'text-plum'}" href="#how-it-works" label="How It Works" tone="secondary" aria-label="How It Works" size="medium" />
+            </div>
+
+            <p class="mt-4 text-sm text-plum font-semibold md:text-base text-center">Currently building our pilot cohort of 5–10 organizations.</p>
+          </div>
+          </div>
         </div>
 
-        <p class="mt-4 text-sm text-secondary-200">Currently building our pilot cohort of 5–10 organizations.</p>
-      </div>
-
-      <div class="md:col-span-6">
-        <div class="rounded-4xl bg-accent p-3 shadow-2xl shadow-primary-900/40">
-          <!-- Replace this image with your final movement/protest/community organizing hero image -->
           <img
-            class="h-[300px] w-full rounded-3xl object-cover md:h-[420px]"
-            src="https://images.unsplash.com/photo-1568940525620-3e9125f89f9f?auto=format&fit=crop&w=1400&q=80"
+            class="absolute z-1 right-0 bottom-10 lg:-bottom-10 min-w-[120%] max-lg:-inset-x-10 lg:min-w-[80%] lg:-right-50 object-cover"
+            src="../../assets/hero-image.png"
             alt="Community organizers marching with signs"
             loading="lazy"
           />
-        </div>
       </div>
     </div>
   </section>
@@ -38,4 +38,5 @@
 
 <script setup>
 import PrimaryButton from '../buttons/PrimaryButton.vue'
+import SvgHeroShape from '../svgs/HeroShape.vue'
 </script>

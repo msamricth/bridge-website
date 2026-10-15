@@ -24,7 +24,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div ref="pageRef" class="min-h-screen bg-cream text-slate-900">
+  <div ref="pageRef" class="min-h-screen bg-cream text-black">
     <SiteHeader />
     <main>
       <HeroSection />

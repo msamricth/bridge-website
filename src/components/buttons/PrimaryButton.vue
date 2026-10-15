@@ -17,6 +17,7 @@
         :key="`${word}-${index}`"
         :ref="setWordRef"
         class="primary-word font-heading"
+        :class="colors.text"
       >
         {{ word }}
       </span>
@@ -25,7 +26,8 @@
     <svg viewBox="0 0 360 64" class="pointer-events-none absolute h-full w-full overflow-visible">
       <path
         ref="mainPath"
-        fill="none"
+        :class="[colors.text, colors.background !== 'none' ? colors.background : '']"
+        :fill="colors.background === 'none' ? 'none' : colors.background"
         stroke="currentColor"
         stroke-width="4"
         stroke-linejoin="round"
@@ -76,6 +78,13 @@ const props = defineProps({
   onClick: {
     type: Function,
     default: null
+  },
+  colors: {
+    type: Object,
+    default: () => ({
+      background: 'none',
+      text: 'text-cream',
+    })
   }
 })
 
@@ -99,12 +108,12 @@ const isReducedMotion = computed(() => {
 
 const toneClasses = computed(() => {
   if (props.tone === 'ink') {
-    return 'text-primary-700 hover:text-accent-700 focus-visible:text-accent-700'
+    return 'text-plum hover:text-coral focus-visible:text-coral'
   }
   if (props.tone === 'secondary') {
-    return 'text-secondary-100 hover:text-highlight focus-visible:text-highlight'
+    return 'text-cream hover:text-yellow focus-visible:text-yellow'
   }
-  return 'text-highlight hover:text-accent focus-visible:text-accent'
+  return 'text-yellow hover:text-coral focus-visible:text-coral'
 })
 
 const wordsForRender = computed(() => props.label.trim().split(/\s+/))

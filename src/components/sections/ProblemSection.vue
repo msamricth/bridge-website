@@ -1,58 +1,54 @@
 <template>
   <section class="bg-cream px-4 py-16 md:px-8 md:py-20">
-    <div class="mx-auto w-full max-w-7xl">
-      <p class="eyebrow">The Problem</p>
-      <h2 class="section-title mt-2">Movements are doing complex, relational work with infrastructure that works against them.</h2>
-      <p class="section-copy mt-5 max-w-4xl">
-        Most tools were built for markets. Movements have been adapting ever since. They assume linear pipelines and
-        individual transactions. But organizing is networked, relational, and constantly shifting.
+    <div class="mx-auto w-full max-w-7xl text-center">
+      <h2 class="section-title text-plum">The Problem</h2>
+      <p class="mx-auto mt-6 max-w-2xl text-sm leading-relaxed text-black md:text-base">
+        Movements do complex, relational work using infrastructure that was built for markets. Most tools assume linear
+        pipelines, individual transactions, and static data. Organizing is networked, relational, constantly shifting,
+        and built on trust.
       </p>
 
-      <div class="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">What Tools Assume</h3>
-          <ul class="card-list">
-            <li>Linear pipelines</li>
-            <li>Individual contacts</li>
-            <li>Transactions over relationships</li>
-            <li>Static data</li>
-          </ul>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">What This Looks Like In Practice</h3>
-          <ul class="card-list">
-            <li>Relationships tracked across multiple spreadsheets</li>
-            <li>Context lost when staff turn over</li>
-            <li>No clear view of networks or power</li>
-            <li>Constant manual work to keep things updated</li>
-          </ul>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">What Organizing Actually Is</h3>
-          <ul class="card-list">
-            <li>Networked</li>
-            <li>Relational</li>
-            <li>Constantly shifting</li>
-            <li>Context-dependent</li>
-          </ul>
-        </article>
-
-        <article class="js-reveal card-base bg-white">
-          <h3 class="card-title">What It Costs</h3>
-          <ul class="card-list">
-            <li>Lost coordination</li>
-            <li>Missed opportunities</li>
-            <li>Slower response in key moments</li>
-            <li>Weakened collective power</li>
-          </ul>
+      <div class="mx-auto mt-10 grid max-w-3xl gap-4 text-left md:grid-cols-2">
+        <article v-for="card in cards" :key="card.title" class="js-reveal rounded-xl bg-plum p-5 text-cream">
+          <div class="border-l-4 border-cream pl-4">
+            <h3 class="font-main text-sm font-bold uppercase tracking-wide">{{ card.title }}</h3>
+            <ul class="mt-2 space-y-1 text-xs leading-relaxed md:text-sm">
+              <li v-for="item in card.items" :key="item">{{ item }}</li>
+            </ul>
+          </div>
         </article>
       </div>
 
-      <p class="mt-10 text-lg font-semibold text-primary-700">
-        Movements don’t need better dashboards. They need infrastructure that understands how power actually moves.
-      </p>
+      <div class="js-reveal mx-auto mt-4 max-w-3xl rounded-xl bg-plum px-6 py-8 text-center text-cream">
+        <p class="text-sm font-bold md:text-base">Movements don’t need better dashboards.</p>
+        <p class="mt-4 text-sm font-bold md:text-base">They need infrastructure that understands how power actually moves.</p>
+      </div>
     </div>
   </section>
 </template>
+
+<script setup>
+const cards = [
+  {
+    title: 'What Tools Assume',
+    items: ['Linear pipelines', 'Individual contacts', 'Transactions over relationships', 'Static data']
+  },
+  {
+    title: 'What This Looks Like In Practice',
+    items: [
+      'Relationships tracked across multiple spreadsheets',
+      'Context lost when staff turn over',
+      'No clear view of networks or power',
+      'Constant manual work to keep things updated'
+    ]
+  },
+  {
+    title: 'What Organizing Actually Is',
+    items: ['Networked', 'Relational', 'Constantly shifting', 'Context-dependent']
+  },
+  {
+    title: 'What It Costs',
+    items: ['Lost coordination', 'Missed opportunities', 'Slower response in key moments', 'Weakened collective power']
+  }
+]
+</script>

@@ -7,9 +7,11 @@
       alt="People in community gathering"
       loading="lazy"
     />
-    <div class="absolute inset-0 bg-accent/80 mix-blend-multiply" />
+    <div class="absolute inset-0 bg-coral/85 mix-blend-multiply" />
     <div class="relative mx-auto w-full max-w-7xl px-4 py-20 text-center md:px-8 md:py-24">
-      <blockquote class="font-heading text-4xl font-bold leading-tight text-white md:text-6xl">“Rebellions are built on hope.”</blockquote>
+      <blockquote class="mx-auto max-w-4xl font-heading text-4xl font-bold leading-tight text-cream md:text-6xl">
+        “The tools we build shape the power we build.”
+      </blockquote>
     </div>
   </section>
 </template>

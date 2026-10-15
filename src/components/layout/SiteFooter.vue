@@ -1,20 +1,18 @@
 <template>
-  <footer class="border-t border-primary-900/20 bg-cream px-4 py-10 md:px-8">
-    <div class="mx-auto flex w-full max-w-7xl flex-col gap-3 text-sm text-slate-700 md:flex-row md:items-center md:justify-between">
+  <footer class="bg-plum px-4 py-8 text-cream md:px-8">
+    <div class="mx-auto flex w-full max-w-7xl flex-col gap-4 md:flex-row md:items-end md:justify-between">
       <div>
-        <p class="font-heading text-xl font-bold text-primary-700">Circle CRM</p>
-        <p>Democratically governed infrastructure for collective power.</p>
+        <p class="flex items-center gap-2 font-heading text-xl font-bold">
+          <svg viewBox="0 0 32 32" class="h-8 w-8" aria-hidden="true">
+            <circle cx="16" cy="16" r="12" fill="none" stroke="currentColor" stroke-width="5" class="text-coral" />
+          </svg>
+          Circle CRM
+        </p>
+        <p class="mt-3 font-heading text-sm font-semibold">Democratically governed infrastructure for collective power.</p>
       </div>
-      <PrimaryButton
-        href="mailto:organizer@domain.com"
-        label="Email Organizers"
-        tone="ink"
-        aria-label="Email organizers"
-      />
+      <a href="mailto:organizer@domain.com" class="text-sm font-semibold transition hover:text-yellow">
+        organizer@domain.com
+      </a>
     </div>
   </footer>
 </template>
-
-<script setup>
-import PrimaryButton from '../buttons/PrimaryButton.vue'
-</script>
